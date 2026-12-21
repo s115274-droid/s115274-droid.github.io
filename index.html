@@ -4,191 +4,221 @@
 
 <head>
 
-<meta charset="UTF-8">
+  <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>測測你的人格屬性 ✦</title>
+  <title>測測你的人格屬性 ✦</title>
 
-<link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 
 </head>
 
 <body>
 
-<div class="stars">✦　·　˚　✧　·　✦　˚　·　✧</div>
+  <div class="stars">✦　·　˚　✧　·　✦　˚　·　✧</div>
 
-<header>
+  <header>
 
-<a class="logo" href="#" onclick="showHome()">✦ Anime Persona</a>
+    <a class="logo" href="#" onclick="showHome()">✦ Anime Persona</a>
 
-<span>你的專屬動漫人格測驗</span>
+    <span>你的專屬動漫人格測驗</span>
 
-</header>
+  </header>
 
-<main>
+  <main>
 
-<!
--首頁 -->
-<section id="home" class="screen active">
+    <!-
+• 首頁 -->
 
-<div class="hero">
+    <section id="home" class="screen active">
 
-<div class="moon">☾</div>
+      <div class="hero">
 
-<p class="eyebrow">DISCOVER YOUR INNER CHARACTER</p>
+        <div class="moon">☾</div>
 
-<h1>測測你的人格屬性</h1>
+        <p class="eyebrow">DISCOVER YOUR INNER CHARACTER</p>
 
-<p class="intro">
+        <h1>測測你的人格屬性</h1>
 
-每個人都有獨特的性格與故事。<br>
+        <p class="intro">
 
-回答 8 道小問題，尋找屬於你的角色設定吧！
+          每個人都有獨特的性格與故事。<br>
 
-</p>
+          回答 15 道小問題，探索藏在你身上的人格特質吧！
 
-<button class="primary-btn" onclick="startQuiz()">
+        </p>
 
-開始探索 ✦
+        <button class="primary-btn" onclick="startQuiz()">
 
-</button>
+          開始探索 ✦
 
-<p class="small-note">✧ 共 8 題 ・ 約 2 分鐘 ・ 僅供娛樂參考 ✧</p>
+        </button>
 
-</div>
+        <p class="small-note">
 
-<div class="type-preview">
+          ✧ 共 15 題 ・ 約 3 分鐘 ・ 僅供娛樂參考 ✧
 
-<h2>六種人格，等你來發現</h2>
+        </p>
 
-<div class="preview-grid">
+      </div>
 
-<div>❄️<span>冰山觀察家</span></div>
+      <!-
+• 十二種人格預覽 -->
 
-<div>☀️<span>氣氛製造機</span></div>
+      <div class="type-preview">
 
-<div>🍮<span>拖延系天才</span></div>
+        <h2>十二種人格，等你來發現</h2>
 
-<div>🌙<span>腦內劇場導演</span></div>
+        <div class="preview-grid">
 
-<div>🌷<span>溫柔型支援角色</span></div>
+          <div>🔥<span>不服輸行動派</span></div>
 
-<div>⚡<span>混沌系主角</span></div>
+          <div>🔍<span>細節解讀者</span></div>
 
-</div>
+          <div>🛡️<span>可靠支援者</span></div>
 
-</div>
+          <div>🌙<span>獨立思考者</span></div>
 
-</section>
+          <div>🎤<span>天生表演者</span></div>
 
-<!
--測驗頁 -->
-<section id="quiz" class="screen">
+          <div>🎨<span>靈感製造機</span></div>
 
-<div class="quiz-card">
+          <div>🍃<span>隨心探索家</span></div>
 
-<p class="eyebrow">FIND YOUR PERSONA</p>
+          <div>💎<span>細節收藏家</span></div>
 
-<div class="progress-info">
+          <div>🍓<span>反差系傲嬌</span></div>
 
-<span id="question-number">QUESTION 1 / 8</span>
+          <div>☁️<span>情緒共感者</span></div>
 
-<span id="progress-percent">12%</span>
+          <div>♟️<span>長線布局者</span></div>
 
-</div>
+          <div>🌌<span>浪漫幻想家</span></div>
 
-<div class="progress-bar">
+        </div>
 
-<div id="progress-fill"></div>
+      </div>
 
-</div>
+    </section>
 
-<h2 id="question-title"></h2>
+    <!-
+• 測驗頁 -->
 
-<p id="question-subtitle">選擇最符合你直覺的答案吧！</p>
+    <section id="quiz" class="screen">
 
-<div id="options" class="options"></div>
+      <div class="quiz-card">
 
-<div class="quiz-buttons">
+        <p class="eyebrow">FIND YOUR PERSONA</p>
 
-<button id="prev-btn" class="secondary-btn" onclick="previousQuestion()">
+        <div class="progress-info">
 
-← 上一題
+          <span id="question-number">QUESTION 1 / 15</span>
 
-</button>
+          <span id="progress-percent">0%</span>
 
-</div>
+        </div>
 
-</div>
+        <div class="progress-bar">
 
-</section>
+          <div id="progress-fill"></div>
 
-<!
--結果頁 -->
-<section id="result" class="screen">
+        </div>
 
-<div class="result-card">
+        <h2 id="question-title"></h2>
 
-<p class="eyebrow">YOUR ANIME PERSONA</p>
+        <p id="question-subtitle">
 
-<p class="result-label">你的專屬人格是</p>
+          選擇最符合你直覺的答案吧！
 
-<div id="result-emoji" class="result-emoji"></div>
+        </p>
 
-<h1 id="result-name"></h1>
+        <div id="options" class="options"></div>
 
-<p id="result-tagline" class="result-tagline"></p>
+        <div class="quiz-buttons">
 
-<div class="result-details">
+          <button id="prev-btn"
 
-<h3>✦ 人格介紹</h3>
+            class="secondary-btn"
 
-<p id="result-description"></p>
+            onclick="previousQuestion()">
 
-<h3>✦ 你的性格關鍵字</h3>
+            ← 上一題
 
-<div id="result-tags" class="tags"></div>
+          </button>
 
-<h3>✦ 你的隱藏特質</h3>
+        </div>
 
-<p id="result-strength"></p>
+      </div>
 
-<h3>✦ 角色小語</h3>
+    </section>
 
-<blockquote id="result-quote"></blockquote>
+    <!-
+• 結果頁 -->
 
-</div>
+    <section id="result" class="screen">
 
-<button class="primary-btn" onclick="restartQuiz()">
+      <div class="result-card">
 
-再測驗一次 ↻
+        <p class="eyebrow">YOUR ANIME PERSONA</p>
 
-</button>
+        <p class="result-label">你的專屬人格是</p>
 
-<button class="secondary-btn share-btn" onclick="shareResult()">
+        <div id="result-emoji" class="result-emoji"></div>
 
-複製我的測驗結果
+        <h1 id="result-name"></h1>
 
-</button>
+        <p id="result-tagline" class="result-tagline"></p>
 
-<p id="share-message" class="small-note"></p>
+        <div class="result-details">
 
-</div>
+          <h3>✦ 人格介紹</h3>
 
-</section>
+          <p id="result-description"></p>
 
-</main>
+          <h3>✦ 你的性格關鍵字</h3>
 
-<footer>
+          <div id="result-tags" class="tags"></div>
 
-<p>✧ Anime Persona Test ✧</p>
+          <h3>✦ 你的隱藏特質</h3>
 
-<p>Made with curiosity and a little magic.</p>
+          <p id="result-strength"></p>
 
-</footer>
+          <h3>✦ 角色小語</h3>
 
-<script src="script.js"></script>
+          <blockquote id="result-quote"></blockquote>
+
+        </div>
+
+        <button class="primary-btn" onclick="restartQuiz()">
+
+          再測驗一次 ↻
+
+        </button>
+
+        <button class="secondary-btn share-btn" onclick="shareResult()">
+
+          複製我的測驗結果
+
+        </button>
+
+        <p id="share-message" class="small-note"></p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <p>✧ Anime Persona Test ✧</p>
+
+    <p>Made with curiosity and a little magic.</p>
+
+  </footer>
+
+  <script src="script.js"></script>
 
 </body>
 
