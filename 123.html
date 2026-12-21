@@ -1,1 +1,195 @@
-hello world
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>動漫人格測驗所 ✦</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="stars">✦　·　˚　✧　·　✦　˚　·　✧</div>
+
+<header>
+
+<a class="logo" href="#" onclick="showHome()">✦ Anime Persona</a>
+
+<span>你的專屬動漫人格測驗</span>
+
+</header>
+
+<main>
+
+<!
+-首頁 -->
+<section id="home" class="screen active">
+
+<div class="hero">
+
+<div class="moon">☾</div>
+
+<p class="eyebrow">DISCOVER YOUR INNER CHARACTER</p>
+
+<h1>如果你是動漫角色，<br>你會是哪一種類型？</h1>
+
+<p class="intro">
+
+每個人都有獨特的性格與故事。<br>
+
+回答 8 道小問題，尋找屬於你的角色設定吧！
+
+</p>
+
+<button class="primary-btn" onclick="startQuiz()">
+
+開始探索 ✦
+
+</button>
+
+<p class="small-note">✧ 共 8 題 ・ 約 2 分鐘 ・ 僅供娛樂參考 ✧</p>
+
+</div>
+
+<div class="type-preview">
+
+<h2>六種人格，等你來發現</h2>
+
+<div class="preview-grid">
+
+<div>❄️<span>冰山觀察家</span></div>
+
+<div>☀️<span>氣氛製造機</span></div>
+
+<div>🍮<span>拖延系天才</span></div>
+
+<div>🌙<span>腦內劇場導演</span></div>
+
+<div>🌷<span>溫柔型支援角色</span></div>
+
+<div>⚡<span>混沌系主角</span></div>
+
+</div>
+
+</div>
+
+</section>
+
+<!
+-測驗頁 -->
+<section id="quiz" class="screen">
+
+<div class="quiz-card">
+
+<p class="eyebrow">FIND YOUR PERSONA</p>
+
+<div class="progress-info">
+
+<span id="question-number">QUESTION 1 / 8</span>
+
+<span id="progress-percent">12%</span>
+
+</div>
+
+<div class="progress-bar">
+
+<div id="progress-fill"></div>
+
+</div>
+
+<h2 id="question-title"></h2>
+
+<p id="question-subtitle">選擇最符合你直覺的答案吧！</p>
+
+<div id="options" class="options"></div>
+
+<div class="quiz-buttons">
+
+<button id="prev-btn" class="secondary-btn" onclick="previousQuestion()">
+
+← 上一題
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!
+-結果頁 -->
+<section id="result" class="screen">
+
+<div class="result-card">
+
+<p class="eyebrow">YOUR ANIME PERSONA</p>
+
+<p class="result-label">你的專屬人格是</p>
+
+<div id="result-emoji" class="result-emoji"></div>
+
+<h1 id="result-name"></h1>
+
+<p id="result-tagline" class="result-tagline"></p>
+
+<div class="result-details">
+
+<h3>✦ 人格介紹</h3>
+
+<p id="result-description"></p>
+
+<h3>✦ 你的性格關鍵字</h3>
+
+<div id="result-tags" class="tags"></div>
+
+<h3>✦ 你的隱藏特質</h3>
+
+<p id="result-strength"></p>
+
+<h3>✦ 角色小語</h3>
+
+<blockquote id="result-quote"></blockquote>
+
+</div>
+
+<button class="primary-btn" onclick="restartQuiz()">
+
+再測驗一次 ↻
+
+</button>
+
+<button class="secondary-btn share-btn" onclick="shareResult()">
+
+複製我的測驗結果
+
+</button>
+
+<p id="share-message" class="small-note"></p>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>✧ Anime Persona Test ✧</p>
+
+<p>Made with curiosity and a little magic.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
