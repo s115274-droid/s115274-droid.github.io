@@ -364,7 +364,7 @@ function selectOption(optionIndex) {
   answers[currentQuestion] = optionIndex;
 
   if (currentQuestion < questions.length 
-• 1) {
+- 1) {
     currentQuestion++;
     renderQuestion();
   } else {
@@ -438,8 +438,7 @@ function getBestPersonality(scores, mainCounts) {
   personalityOrder.sort((a, b) => {
     // 第一順位：總分較高
     if (scores[b] !== scores[a]) {
-      return scores[b] 
-• scores[a];
+      return scores[b] - scores[a];
     }
 
     // 第二順位：主要傾向次數較多
@@ -464,7 +463,7 @@ function getDynamicKeywords(scores) {
   const sortedKeywords = Object.keys(scores)
     .map(Number)
     .sort((a, b) => scores[b] 
-• scores[a] || a • b);
+• scores[a] || a - b);
 
   // 至少顯示前 4 名
   const selected = sortedKeywords.slice(0, 4);
