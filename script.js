@@ -190,8 +190,7 @@ currentQuestion === 0 ? "hidden" : "visible";
 function selectOption(type) {
 answers[currentQuestion] = type;
 
-if (currentQuestion < questions.length
-1) {
+if (currentQuestion < questions.length1) {
 currentQuestion++;
 renderQuestion();
 } else {
