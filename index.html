@@ -108,7 +108,107 @@
     </section>
 
     <!-
-• 測驗頁 -->
+<!-- 人格圖鑑頁 -->
+
+<section id="encyclopedia" class="screen">
+
+  <div class="encyclopedia-card">
+
+    <p class="eyebrow">EXPLORE THE PERSONAS</p>
+
+    <h1>人格圖鑑</h1>
+
+    <p class="intro">
+
+      十二種不同的性格，十二種獨特的故事。<br>
+
+      點擊卡片，探索每種人格的內在世界吧！
+
+    </p>
+
+    <div id="personality-grid" class="personality-grid"></div>
+
+    <button class="secondary-btn" onclick="showHome()">
+
+      ← 返回首頁
+
+    </button>
+
+  </div>
+
+</section>
+
+<!-- 人格詳細介紹頁 -->
+
+<section id="personality-detail" class="screen">
+
+  <div class="personality-detail-card">
+
+    <button class="secondary-btn back-btn"
+
+      onclick="showEncyclopedia()">
+
+      ← 返回人格圖鑑
+
+    </button>
+
+    <p class="eyebrow">PERSONALITY PROFILE</p>
+
+    <div id="detail-emoji" class="result-emoji"></div>
+
+    <h1 id="detail-name"></h1>
+
+    <p id="detail-tagline" class="result-tagline"></p>
+
+    <div class="result-details">
+
+      <h3>✦ 核心定位</h3>
+
+      <p id="detail-description"></p>
+
+      <h3>✦ 核心動力</h3>
+
+      <p id="detail-motivation"></p>
+
+      <h3>✦ 性格優勢</h3>
+
+      <p id="detail-strengths"></p>
+
+      <h3>✦ 主要盲點</h3>
+
+      <p id="detail-blindspots"></p>
+
+      <h3>✦ 人際互動</h3>
+
+      <p id="detail-relationships"></p>
+
+      <h3>✦ 內在需求</h3>
+
+      <p id="detail-needs"></p>
+
+      <h3>✦ 成長方向</h3>
+
+      <p id="detail-growth"></p>
+
+      <h3>✦ 角色小語</h3>
+
+      <blockquote id="detail-quote"></blockquote>
+
+    </div>
+
+    <button class="primary-btn"
+
+      onclick="showEncyclopedia()">
+
+      返回人格圖鑑 ✦
+
+    </button>
+
+  </div>
+
+</section>
+    
+    • 測驗頁 -->
 
     <section id="quiz" class="screen">
 
