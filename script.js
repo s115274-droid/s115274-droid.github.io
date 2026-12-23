@@ -578,4 +578,3 @@ async function shareResult() {
       "目前無法自動複製，請手動複製結果文字。";
   }
 }
-alert("JavaScript 成功執行！");
