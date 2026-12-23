@@ -443,8 +443,7 @@ function getBestPersonality(scores, mainCounts) {
 
     // 第二順位：主要傾向次數較多
     if (mainCounts[b] !== mainCounts[a]) {
-      return mainCounts[b] 
-• mainCounts[a];
+    return mainCounts[b] - mainCounts[a];
     }
 
     // 第三順位：固定人格順序
@@ -463,7 +462,7 @@ function getDynamicKeywords(scores) {
   const sortedKeywords = Object.keys(scores)
     .map(Number)
     .sort((a, b) => scores[b] 
-• scores[a] || a - b);
+- scores[a] || a - b);
 
   // 至少顯示前 4 名
   const selected = sortedKeywords.slice(0, 4);
@@ -579,4 +578,4 @@ async function shareResult() {
       "目前無法自動複製，請手動複製結果文字。";
   }
 }
-alert("JavaScript 成功執行！"）;
+alert("JavaScript 成功執行！");
