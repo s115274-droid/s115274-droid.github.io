@@ -350,3 +350,90 @@ grid-template-columns: repeat(2, 1fr);
 font-size: 19px;
 }
 }
+/* =========================
+   人格圖鑑
+========================= */
+
+.encyclopedia-card,
+.personality-detail-card {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 28px;
+  padding: 40px 30px;
+  box-shadow: 0 12px 35px rgba(80, 65, 120, 0.12);
+  text-align: center;
+}
+
+.personality-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.personality-card {
+  border: 1px solid rgba(131, 118, 187, 0.15);
+  border-radius: 20px;
+  padding: 24px 10px;
+  background: rgba(255, 255, 255, 0.8);
+  color: var(--text);
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-family: inherit;
+}
+
+.personality-card:hover {
+  transform: translateY(-5px);
+  background: white;
+  box-shadow: 0 8px 20px rgba(80, 65, 120, 0.12);
+}
+
+.personality-emoji {
+  display: block;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.personality-name {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.personality-hint {
+  display: block;
+  font-size: 12px;
+  margin-top: 8px;
+  color: #9189a8;
+}
+
+.personality-detail-card {
+  text-align: left;
+}
+
+.personality-detail-card > h1,
+.personality-detail-card > .eyebrow,
+.personality-detail-card > .result-emoji,
+.personality-detail-card > .result-tagline {
+  text-align: center;
+}
+
+.back-btn {
+  margin-bottom: 25px;
+}
+
+@media (max-width: 600px) {
+  .personality-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .encyclopedia-card,
+  .personality-detail-card {
+    padding: 28px 18px;
+  }
+
+  .personality-card {
+    padding: 20px 8px;
+  }
+}
