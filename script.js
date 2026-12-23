@@ -578,3 +578,56 @@ async function shareResult() {
       "目前無法自動複製，請手動複製結果文字。";
   }
 }
+// =========================
+// 人格圖鑑功能
+// =========================
+
+function showEncyclopedia() {
+  renderEncyclopedia();
+  showScreen("encyclopedia");
+}
+
+// 建立十二張人格卡片
+function renderEncyclopedia() {
+  const grid = document.getElementById("personality-grid");
+
+  grid.innerHTML = "";
+
+  Object.keys(personalities).forEach(id => {
+    const person = personalities[id];
+
+    const card = document.createElement("button");
+    card.className = "personality-card";
+
+    card.innerHTML = `
+      <span class="personality-emoji">${person.emoji}</span>
+      <span class="personality-name">${person.name}</span>
+      <span class="personality-hint">點擊探索 ✦</span>
+    `;
+
+    card.onclick = () => showPersonalityDetail(id);
+
+    grid.appendChild(card);
+  });
+}
+
+// 顯示單一人格的詳細介紹
+function showPersonalityDetail(id) {
+  const person = personalities[id];
+
+  if (!person) return;
+
+  document.getElementById("detail-emoji").textContent = person.emoji;
+  document.getElementById("detail-name").textContent = person.name;
+  document.getElementById("detail-tagline").textContent = person.tagline;
+  document.getElementById("detail-description").textContent = person.description;
+  document.getElementById("detail-motivation").textContent = person.motivation;
+  document.getElementById("detail-strengths").textContent = person.strengths;
+  document.getElementById("detail-blindspots").textContent = person.blindspots;
+  document.getElementById("detail-relationships").textContent = person.relationships;
+  document.getElementById("detail-needs").textContent = person.needs;
+  document.getElementById("detail-growth").textContent = person.growth;
+  document.getElementById("detail-quote").textContent = person.quote;
+
+  showScreen("personality-detail");
+}
