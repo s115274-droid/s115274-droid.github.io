@@ -645,9 +645,6 @@ function showResult() {
 
     document.getElementById("result").appendChild(encyclopediaBtn);
   }
-
-  showScreen("result");
-}
   showScreen("result");
 }
 
