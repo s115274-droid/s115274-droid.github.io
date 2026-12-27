@@ -626,7 +626,28 @@ function showResult() {
   window.currentResult = currentResult;
 
   document.getElementById("share-message").textContent = "";
+  
+  window.currentResult = currentResult;
 
+  document.getElementById("share-message").textContent = "";
+
+  // 查看詳細人格圖鑑按鈕
+  let encyclopediaBtn = document.getElementById("result-encyclopedia-btn");
+
+  if (!encyclopediaBtn) {
+    encyclopediaBtn = document.createElement("button");
+
+    encyclopediaBtn.id = "result-encyclopedia-btn";
+    encyclopediaBtn.className = "primary-btn";
+    encyclopediaBtn.textContent = "📖 查看詳細人格圖鑑";
+
+    encyclopediaBtn.addEventListener("click", showEncyclopedia);
+
+    document.getElementById("result").appendChild(encyclopediaBtn);
+  }
+
+  showScreen("result");
+}
   showScreen("result");
 }
 
